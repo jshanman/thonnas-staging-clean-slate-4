@@ -1,0 +1,12 @@
+{
+  "name": "staging-clean-slate-4",
+  "version": "1.0.0",
+  "dependencies": {
+    "@thonnas/arch-thonnas": "^0.3.0-beta.27",
+    "@thonnas/sdlc-thonnas": "^0.2.0-beta.3"
+  },
+  "thonnas": {
+    "package_type": "project",
+    "root_domain": "burner1.parfiamlabs.com"
+  }
+}
